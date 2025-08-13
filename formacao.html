@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formação - Ícaro Luis Aranha</title>
+  <style>/* ===================================================
+   CSS Principal - Tema Escuro com Menu Lateral
+   Autor: Ícaro Luis Aranha
+   Descrição: Estilização do portfólio pessoal
+   =================================================== */
+
+/* Reset básico */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #121212;
+  color: #f0f0f0;
+  display: flex;
+}
+
+/* Menu lateral */
+.sidebar {
+  width: 220px;
+  background-color: #1f1f1f;
+  height: 100vh;
+  padding: 20px;
+  box-sizing: border-box;
+  position: fixed;
+  top: 0;
+  left: 0;
+}
+
+.sidebar h2 {
+  color: #ffffff;
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar ul li {
+  margin-bottom: 15px;
+}
+
+.sidebar ul li a {
+  text-decoration: none;
+  color: #ccc;
+  transition: 0.3s;
+}
+
+.sidebar ul li a:hover {
+  color: #00ffe7;
+}
+
+/* Conteúdo principal */
+.content {
+  margin-left: 240px;
+  padding: 40px;
+  max-width: 800px;
+}
+
+.content h1 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.content p {
+  line-height: 1.6;
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+/* Formulário de contato */
+form input[type="text"],
+form input[type="email"],
+form textarea {
+  width: 100%;
+  padding: 10px;
+  background: #1a1a1a;
+  color: #f0f0f0;
+  border: 1px solid #2a2a2a;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+form input[type="submit"] {
+  background: #00ffe7;
+  color: #000;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: not-allowed;
+  opacity: 0.9;
+}
+
+/* =============================
+   Estilo especial para links de PDF
+   ============================= */
+/* O seletor [href$=".pdf"] aplica estilos apenas a links que terminam com ".pdf"
+   Isso garante que todos os links para arquivos PDF recebam destaque visual */
+a[href$=".pdf"] {
+  color: #ff5555; /* Vermelho */
+  font-weight: bold; /* Negrito */
+}
+
+/* =============================
+   Tema claro (ativado via JS: body.tema-claro)
+   ============================= */
+body.tema-claro { background-color: #f5f5f5; color: #000; }
+body.tema-claro .sidebar { background-color: #e0e0e0; }
+body.tema-claro .sidebar ul li a { color: #000; }
+body.tema-claro .sidebar ul li a:hover { color: #333; }
+
+</style>
+</head>
+<body>
+  <nav class="sidebar">
+    <h2>Ícaro L. Aranha</h2>
+    <ul>
+      <li><a href="index.html">Sobre Mim</a></li>
+      <li><a href="formacao.html">Formação</a></li>
+      <li><a href="portfolio.html">Portfólio</a></li>
+      <li><a href="contato.html">Contato</a></li>
+      <li>
+    <button id="btnTrocarTema" onclick="trocarTema()" aria-pressed="false" style="width:100%;padding:10px;margin-top:10px;border:none;border-radius:8px;cursor:pointer;">
+      <span id="themeIcon" aria-hidden="true">🌙</span> Trocar tema
+    </button>
+  </li>
+</ul>
+  </nav>
+  <main class="content">
+    
+<h1>Formação Acadêmica</h1>
+<p>Atualmente curso <strong>Tecnologia em Ciência de Dados</strong> pela UNINTER (EAD).</p>
+<p>Também estou cursando o <strong>Bacharelado em Ciências Contábeis</strong> em outra instituição, também na modalidade EAD.</p>
+<p>Sou graduado em <strong>Licenciatura em Ciências Biológicas</strong> (2013) e atuei por cerca de 6 meses como professor na área em escola pública estadual.</p>
+<p>Sou técnico em Informática, curso concluído entre 2003 e 2004 no Centro Paula Souza, em Leme/SP.</p>
+<p>Cursei o ensino médio na Escola Estadual Profª Maria Joaquina de Arruda, em minha cidade natal.</p>
+<h2>Idiomas</h2>
+<p><strong>Inglês e espanhol:</strong> Nível intermediário (boa leitura, escrita e compreensão, mas não fluente)</p>
+<p><strong>Alemão:</strong> Dois semestres cursados na Wizard Idiomas (não fluente)</p>
+
+  </main>
+    <footer style="margin-top:40px; font-size:14px; text-align:center;">
+      Data e hora atual: <span id="dataHora"></span>
+    </footer>
+<script src="script.js"></script>
+</body>
+</html>
